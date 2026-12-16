@@ -1,0 +1,443 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0F766E">
+
+    <title>KALO Marie Annick | Création de sites vitrines</title>
+    <meta name="description" content="KALO Marie Annick, développeuse web : sites vitrines, landing pages et boutiques simples pour les petites entreprises. Projets de démonstration et contact WhatsApp.">
+
+    <!-- Aperçu lors d'un partage -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="KALO Marie Annick | Création de sites vitrines">
+    <meta property="og:description" content="Sites vitrines clairs et adaptés au téléphone pour les petites entreprises.">
+
+    <!-- Icône du site -->
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F766E'/%3E%3Ctext x='32' y='44' font-family='Arial' font-size='36' font-weight='700' text-anchor='middle' fill='white'%3EA%3C/text%3E%3C/svg%3E">
+
+    <!-- Polices : Inter (texte) et Montserrat (titres et logo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+
+    <!-- Icônes des technologies -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+
+    <!-- Feuille de style -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Réglage des polices uniquement, les couleurs ne changent pas -->
+    <style>
+        body, button, input, textarea { font-family: 'Inter', Arial, sans-serif; }
+        h1, h2, h3, .logo { font-family: 'Montserrat', Arial, sans-serif; }
+        h1, h2, .logo { font-weight: 800; }
+        h3 { font-weight: 700; }
+    </style>
+</head>
+
+<body>
+
+<!-- ICÔNES SVG -->
+<svg aria-hidden="true" style="position:absolute;width:0;height:0;overflow:hidden" focusable="false">
+    <symbol id="i-menu" viewBox="0 0 24 24"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-message" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-layout" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/></symbol>
+    <symbol id="i-megaphone" viewBox="0 0 24 24"><path d="m3 11 18-5v12L3 14v-3z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></symbol>
+    <symbol id="i-graduation" viewBox="0 0 24 24"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"/><path d="M22 10v6"/><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"/></symbol>
+</svg>
+
+<a href="#contenu" class="lien-evitement">Aller au contenu</a>
+
+<header class="header">
+    <nav class="navigation" aria-label="Navigation principale">
+        <a href="#accueil" class="logo">&lt;/&gt; ANNICK KALO<span>.</span></a>
+
+        <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-principal">
+            <svg class="icone icone-ouvrir"><use href="#i-menu"/></svg>
+            <svg class="icone icone-fermer"><use href="#i-x"/></svg>
+        </button>
+
+        <ul class="menu" id="menu-principal">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#faq">Questions</a></li>
+            <li class="menu-contact-mobile"><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#contact" class="contact-menu">Me contacter</a>
+    </nav>
+</header>
+
+<main id="contenu">
+
+    <!-- ACCUEIL -->
+    <section class="accueil" id="accueil">
+        <div class="accueil-contenu">
+            <p class="presentation">KALO Marie Annick, développeuse web</p>
+
+            <h1>Un site clair pour présenter votre activité</h1>
+
+            <p class="description">
+                Je crée des sites vitrines, des landing pages et des boutiques simples
+                pour les petites entreprises. Chaque site s'affiche correctement sur
+                téléphone, là où vos clients vous cherchent.
+            </p>
+
+            <div class="boutons">
+                <a href="https://wa.me/261328719846?text=Bonjour%20Annick%2C%20je%20souhaite%20un%20site%20web%20pour%20mon%20activit%C3%A9."
+                   class="bouton" target="_blank" rel="noopener noreferrer">
+                    <svg class="icone" aria-hidden="true"><use href="#i-message"/></svg>
+                    Demander un site
+                </a>
+
+                <a href="#projets" class="bouton-secondaire">Voir mes projets</a>
+            </div>
+
+            <ul class="points-forts">
+                <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Adapté au téléphone, à la tablette et à l'ordinateur</li>
+                <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Réponse directe sur WhatsApp</li>
+                <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>4 projets à visiter en ligne</li>
+            </ul>
+        </div>
+
+        <figure class="portrait">
+            <img src="images/K.M.Annick.png" alt="Portrait de KALO Marie Annick" width="520" height="650">
+            <figcaption>
+                <strong>KALO Marie Annick</strong>
+                <span>Développeuse web en formation à DEV IA SCHOOL</span>
+            </figcaption>
+        </figure>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="bande-sombre" id="services">
+        <div class="contenu-section">
+            <div class="section-titre">
+                <h2>Ce que je peux créer pour vous</h2>
+                <p>Trois types de sites, chacun avec un exemple à visiter.</p>
+            </div>
+
+            <div class="services">
+                <article class="service">
+                    <svg class="icone icone-service" aria-hidden="true"><use href="#i-layout"/></svg>
+                    <h3>Site vitrine</h3>
+                    <p>Pour présenter votre entreprise, vos produits et vos coordonnées sur un site clair.</p>
+                    <ul class="liste-check">
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Présentation de l'activité</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Photos, horaires et contact</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Affichage sur téléphone</li>
+                    </ul>
+                    <div class="service-liens">
+                        <a href="projets/STESCIE/index.html" target="_blank" rel="noopener noreferrer">Voir un exemple</a>
+                        <a href="https://comeup.com/" target="_blank" rel="noopener noreferrer">Commander sur ComeUp</a>
+                    </div>
+                </article>
+
+                <article class="service">
+                    <svg class="icone icone-service" aria-hidden="true"><use href="#i-megaphone"/></svg>
+                    <h3>Landing page</h3>
+                    <p>Une seule page pour présenter une offre et amener le visiteur à vous contacter.</p>
+                    <ul class="liste-check">
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Une offre mise en avant</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Bouton de contact bien visible</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Lecture rapide sur mobile</li>
+                    </ul>
+                    <div class="service-liens">
+                        <a href="projets/bande-info/index.html" target="_blank" rel="noopener noreferrer">Voir un exemple</a>
+                        <a href="https://comeup.com/" target="_blank" rel="noopener noreferrer">Commander sur ComeUp</a>
+                    </div>
+                </article>
+
+                <article class="service">
+                    <svg class="icone icone-service" aria-hidden="true"><use href="#i-store"/></svg>
+                    <h3>Boutique en ligne simple</h3>
+                    <p>Une boutique avec panier, où le client envoie sa commande directement sur WhatsApp.</p>
+                    <ul class="liste-check">
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Catalogue de produits</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Panier et récapitulatif</li>
+                        <li><svg class="icone" aria-hidden="true"><use href="#i-check"/></svg>Commande par WhatsApp</li>
+                    </ul>
+                    <div class="service-liens">
+                        <a href="projets/ANNICK/index.html" target="_blank" rel="noopener noreferrer">Voir un exemple</a>
+                        <a href="https://comeup.com/" target="_blank" rel="noopener noreferrer">Commander sur ComeUp</a>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJETS -->
+    <section class="section" id="projets">
+        <div class="section-titre">
+            <h2>Mes projets de démonstration</h2>
+            <p>Quatre sites réalisés pendant ma formation, pour montrer ce que je sais faire. Aucun n'a été commandé par un client.</p>
+        </div>
+
+        <div class="grille-projets">
+
+            <article class="projet">
+                <div class="projet-vignette vignette-1">
+                    <svg class="icone" aria-hidden="true"><use href="#i-layout"/></svg>
+                    <span>BANDE INFO</span>
+                </div>
+                <div class="projet-info">
+                    <span class="badge-demo">Projet de démonstration</span>
+                    <h3>BANDE INFO</h3>
+                    <dl class="etude">
+                        <div><dt>Contexte</dt><dd>Une entreprise fictive spécialisée en informatique et en technologie.</dd></div>
+                        <div><dt>Objectif</dt><dd>Présenter ses activités et donner envie de la contacter.</dd></div>
+                        <div><dt>Réalisation</dt><dd>Site vitrine consacré à l'informatique et à la technologie.</dd></div>
+                    </dl>
+                    <ul class="tags" aria-label="Technologies utilisées">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <div class="projet-actions">
+                        <a href="projets/bande-info/index.html" class="bouton" target="_blank" rel="noopener noreferrer">
+                            Voir le projet
+                            <svg class="icone" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projet">
+                <div class="projet-vignette vignette-2">
+                    <svg class="icone" aria-hidden="true"><use href="#i-layout"/></svg>
+                    <span>STESCIE</span>
+                </div>
+                <div class="projet-info">
+                    <span class="badge-demo">Projet de démonstration</span>
+                    <h3>STESCIE, pâtisserie artisanale</h3>
+                    <dl class="etude">
+                        <div><dt>Contexte</dt><dd>Une pâtisserie artisanale à Andapa qui veut se faire connaître en ligne.</dd></div>
+                        <div><dt>Objectif</dt><dd>Présenter ses créations et faciliter le contact avec les clients.</dd></div>
+                        <div><dt>Réalisation</dt><dd>Site vitrine d'une pâtisserie artisanale.</dd></div>
+                    </dl>
+                    <ul class="tags" aria-label="Technologies utilisées">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <div class="projet-actions">
+                        <a href="projets/STESCIE/index.html" class="bouton" target="_blank" rel="noopener noreferrer">
+                            Voir le projet
+                            <svg class="icone" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projet">
+                <div class="projet-vignette vignette-3">
+                    <svg class="icone" aria-hidden="true"><use href="#i-layout"/></svg>
+                    <span>ZAVA</span>
+                </div>
+                <div class="projet-info">
+                    <span class="badge-demo">Projet de démonstration</span>
+                    <h3>ZAVA, agence immobilière</h3>
+                    <dl class="etude">
+                        <div><dt>Contexte</dt><dd>Une agence immobilière qui veut présenter ses biens en ligne.</dd></div>
+                        <div><dt>Objectif</dt><dd>Permettre aux visiteurs de parcourir les biens et d'estimer un crédit.</dd></div>
+                        <div><dt>Réalisation</dt><dd>Présentation des biens et simulateur de crédit en JavaScript.</dd></div>
+                    </dl>
+                    <ul class="tags" aria-label="Technologies utilisées">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <div class="projet-actions">
+                        <a href="projets/ZAVA/index.html" class="bouton" target="_blank" rel="noopener noreferrer">
+                            Voir le projet
+                            <svg class="icone" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="projet">
+                <div class="projet-vignette vignette-4">
+                    <svg class="icone" aria-hidden="true"><use href="#i-layout"/></svg>
+                    <span>ANNICK</span>
+                </div>
+                <div class="projet-info">
+                    <span class="badge-demo">Projet de démonstration</span>
+                    <h3>ANNICK, boutique de beauté</h3>
+                    <dl class="etude">
+                        <div><dt>Contexte</dt><dd>Une boutique de beauté qui souhaite vendre ses produits en ligne.</dd></div>
+                        <div><dt>Objectif</dt><dd>Permettre de choisir des produits et de commander simplement.</dd></div>
+                        <div><dt>Réalisation</dt><dd>Boutique avec produits, panier et commandes par WhatsApp.</dd></div>
+                    </dl>
+                    <ul class="tags" aria-label="Technologies utilisées">
+                        <li>HTML</li><li>CSS</li><li>JavaScript</li>
+                    </ul>
+                    <div class="projet-actions">
+                        <a href="projets/ANNICK/index.html" class="bouton" target="_blank" rel="noopener noreferrer">
+                            Voir le projet
+                            <svg class="icone" aria-hidden="true"><use href="#i-arrow-up-right"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- DÉROULEMENT -->
+    <section class="bande-claire" id="deroulement">
+        <div class="contenu-section">
+            <div class="section-titre">
+                <h2>Comment se passe une commande</h2>
+                <p>Quatre étapes, sans surprise.</p>
+            </div>
+
+            <ol class="etapes">
+                <li>
+                    <h3>Vous m'expliquez votre besoin</h3>
+                    <p>Votre activité, ce que vous voulez montrer, vos textes, vos photos et votre logo si vous en avez un.</p>
+                </li>
+                <li>
+                    <h3>Je prépare une première version</h3>
+                    <p>Je construis le site à partir de vos informations et je vous le montre.</p>
+                </li>
+                <li>
+                    <h3>Nous ajustons ensemble</h3>
+                    <p>Vous me dites ce qu'il faut changer, et je fais les modifications convenues.</p>
+                </li>
+                <li>
+                    <h3>Je livre le site</h3>
+                    <p>Vous recevez le site terminé, prêt à être mis en ligne.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- À PROPOS -->
+    <section class="section" id="apropos">
+        <div class="section-titre">
+            <h2>À propos de moi</h2>
+        </div>
+
+        <div class="apropos-contenu">
+            <div class="apropos-image">
+               <img src="images/ann1.png" alt="Portrait de KALO Marie Annick" width="520" height="650">
+            </div>
+
+            <div class="apropos-texte">
+                <p>
+                    Je suis KALO Marie Annick, développeuse web basée à Andapa, à Madagascar.
+                    Je me forme au développement web et à l'intelligence artificielle
+                    chez DEV IA SCHOOL, où je réalise des projets concrets.
+                </p>
+                <p>
+                    Je crée des sites simples et lisibles. J'utilise l'IA comme outil de travail
+                    pour aller plus vite, et je relis et teste chaque page moi-même.
+                </p>
+
+                <h3>Mes outils</h3>
+                <ul class="outils">
+                    <li><i class="devicon-html5-plain colored" aria-hidden="true"></i>HTML5</li>
+                    <li><i class="devicon-css3-plain colored" aria-hidden="true"></i>CSS3</li>
+                    <li><i class="devicon-javascript-plain colored" aria-hidden="true"></i>JavaScript</li>
+                    <li><i class="devicon-git-plain colored" aria-hidden="true"></i>Git</li>
+                    <li><i class="devicon-github-original" aria-hidden="true"></i>GitHub</li>
+                    <li><i class="devicon-vscode-plain colored" aria-hidden="true"></i>VS Code</li>
+                    <li><span class="outil-texte" aria-hidden="true">AG</span>Google Antigravity</li>
+                    <li><span class="outil-texte" aria-hidden="true">v0</span>v0.dev</li>
+                    <li><span class="outil-texte" aria-hidden="true">R</span>Render</li>
+                </ul>
+
+                <div class="formation-ligne">
+                    <svg class="icone" aria-hidden="true"><use href="#i-graduation"/></svg>
+                    <p><strong>DEV IA SCHOOL</strong>, formation en développement web et intelligence artificielle (en cours)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUESTIONS FRÉQUENTES -->
+    <section class="bande-claire" id="faq">
+        <div class="contenu-section etroit">
+            <div class="section-titre">
+                <h2>Questions fréquentes</h2>
+            </div>
+
+            <div class="faq">
+                <details>
+                    <summary>De quoi avez-vous besoin pour commencer ?<svg class="icone" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                    <p>De vos textes, de vos photos, de votre logo si vous en avez un, et d'une idée de ce que vous voulez montrer. Si vous n'avez pas tout, nous voyons ensemble ce qui est possible.</p>
+                </details>
+                <details>
+                    <summary>Combien de temps faut-il pour un site ?<svg class="icone" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                    <p>Cela dépend du nombre de pages. Le délai est précisé sur chaque service et confirmé avant de commencer.</p>
+                </details>
+                <details>
+                    <summary>Puis-je demander des modifications ?<svg class="icone" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                    <p>Oui. Après la première version, vous dites ce qu'il faut changer et je fais les modifications convenues avant la livraison.</p>
+                </details>
+                <details>
+                    <summary>Mon site s'affichera-t-il sur téléphone ?<svg class="icone" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                    <p>Oui. Je conçois chaque site d'abord pour l'écran du téléphone, puis je l'adapte à la tablette et à l'ordinateur.</p>
+                </details>
+                <details>
+                    <summary>Comment vous contacter ?<svg class="icone" aria-hidden="true"><use href="#i-chevron-down"/></svg></summary>
+                    <p>Par WhatsApp ou par e-mail, avec les coordonnées de la section contact. Vous pouvez aussi commander directement sur ComeUp.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+        <div class="contact-bloc">
+            <div class="contact-texte">
+                <h2>Parlons de votre site</h2>
+                <p>Dites-moi ce que vous faites et ce que vous voulez montrer. Je vous réponds sur WhatsApp ou par e-mail.</p>
+            </div>
+
+            <div class="contact-actions">
+                <a href="https://wa.me/261328719846?text=Bonjour%20Annick%2C%20je%20souhaite%20un%20site%20web%20pour%20mon%20activit%C3%A9."
+                   class="bouton" target="_blank" rel="noopener noreferrer">
+                    <svg class="icone" aria-hidden="true"><use href="#i-message"/></svg>
+                    Écrire sur WhatsApp
+                </a>
+
+                <a href="mailto:kalomarieannick427@gmail.com" class="bouton-secondaire">
+                    <svg class="icone" aria-hidden="true"><use href="#i-mail"/></svg>
+                    Envoyer un e-mail
+                </a>
+
+                <a href="CV%20-%20Annick%20KALO.pdf" download class="bouton-secondaire">
+                    <svg class="icone" aria-hidden="true"><use href="#i-download"/></svg>
+                    Télécharger mon CV
+                </a>
+            </div>
+
+            <dl class="coordonnees">
+                <div><dt>WhatsApp</dt><dd>+261 32 87 19 846</dd></div>
+                <div><dt>E-mail</dt><dd><a href="mailto:kalomarieannick427@gmail.com">kalomarieannick427@gmail.com</a></dd></div>
+                <div><dt>Lieu</dt><dd>Andapa, Madagascar</dd></div>
+            </dl>
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <a href="#accueil" class="logo">&lt;/&gt; ANNICK KALO<span>.</span></a>
+    <p>© 2026 KALO Marie Annick. Tous droits réservés.</p>
+</footer>
+
+<button id="haut" type="button" title="Retour en haut" aria-label="Retour en haut de la page">
+    <svg class="icone" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,372 @@
+﻿
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ANNICK, boutique de beauté à Andapa, Madagascar. Découvrez notre sélection de soins.">
+    <meta name="theme-color" content="#3f6212">
+
+    <title>ANNICK | L'élégance au naturel</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="#accueil" class="logo">ANNICK 🌿</a>
+
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Ouvrir le menu"
+                aria-expanded="false">
+            ☰
+        </button>
+
+        <ul id="navLinks">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#univers">Notre univers</a></li>
+            <li><a href="#produits">Nos produits</a></li>
+            <li><a href="#ingredients">Ingrédients</a></li>
+            <li><a href="#avis">Avis</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <a href="#panier" class="bouton bouton-panier">
+            Panier 🛍 <span id="panier-count">0</span>
+        </a>
+    </nav>
+</header>
+
+<main>
+
+    <!-- ACCUEIL -->
+    <section id="accueil" class="hero">
+        <div class="hero-contenu">
+            <span class="hero-badge">✦ BEAUTÉ • SOIN • ÉLÉGANCE</span>
+
+            <h1>
+                Prenez soin de vous.<br>
+                <span>Révélez votre éclat.</span>
+            </h1>
+
+            <p>
+                Bienvenue dans l'univers ANNICK. Découvrez notre
+                sélection de soins de beauté pour accompagner
+                vos moments de bien-être.
+            </p>
+
+            <div class="hero-boutons">
+                <a href="#produits" class="bouton">
+                    Découvrir la collection ↗
+                </a>
+                <a href="#univers" class="bouton bouton-secondaire">
+                    Explorer notre univers →
+                </a>
+            </div>
+        </div>
+                       <div class="hero-decoration">
+            <img src="creme/images.jpg" alt="Produit ANNICK">
+            <span>ANNICK</span>
+            <span>L'élégance au naturel</span>
+        </div>
+    </section>
+
+    <!-- UNIVERS -->
+    <section id="univers" class="section univers">
+        <p class="surtitre">ANNICK • BEAUTÉ & ÉLÉGANCE</p>
+        <h2>La beauté commence par prendre soin de soi.</h2>
+
+        <p>
+            Nous vous invitons à découvrir une sélection de produits
+            de beauté pensée pour accompagner votre routine quotidienne.
+        </p>
+
+        <a href="#produits" class="lien-section">
+            Découvrir nos produits →
+        </a>
+    </section>
+
+    <!-- PRODUITS -->
+    <section id="produits" class="section produits">
+        <div class="section-entete">
+            <p class="surtitre">NOTRE COLLECTION</p>
+            <h2>Nos essentiels beauté</h2>
+            <p>Découvrez les produits proposés par ANNICK.</p>
+        </div>
+
+        <div class="grille-produits">
+
+            <article class="carte">
+                <div class="carte-image">
+                                        <img src="creme/targeted-image%20(10).webp"
+                         alt="Crème de beauté" loading="lazy">
+                </div>
+
+                <div class="carte-contenu">
+                    <span class="categorie">SOIN DU VISAGE</span>
+                    <h3>Crème de beauté</h3>
+                    <p>Un soin pour compléter votre routine quotidienne de beauté.</p>
+
+                    <div class="carte-bas">
+                        <strong>25 €</strong>
+                        <button class="ajouter-panier"
+                                data-nom="Crème de beauté"
+                                data-prix="25">
+                            Ajouter au panier +
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="carte">
+                <div class="carte-image">
+                                        <img src="creme/targeted-image%20(5).jpg"
+                         alt="Crème hydratante" loading="lazy">
+                </div>
+
+                <div class="carte-contenu">
+                    <span class="categorie">SOIN HYDRATANT</span>
+                    <h3>Crème hydratante</h3>
+                    <p>Une crème pour prendre soin de votre peau au quotidien.</p>
+
+                    <div class="carte-bas">
+                        <strong>20 €</strong>
+                        <button class="ajouter-panier"
+                                data-nom="Crème hydratante"
+                                data-prix="20">
+                            Ajouter au panier +
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+            <article class="carte">
+                <div class="carte-image">
+                                        <img src="creme/targeted-image%20(11).webp"
+                         alt="Collection de produits cosmétiques"
+                         loading="lazy">
+                </div>
+
+                <div class="carte-contenu">
+                    <span class="categorie">COLLECTION BEAUTÉ</span>
+                    <h3>Collection de soins</h3>
+                    <p>Découvrez une sélection de produits pour votre routine beauté.</p>
+
+                    <div class="carte-bas">
+                        <strong>30 €</strong>
+                        <button class="ajouter-panier"
+                                data-nom="Collection de soins"
+                                data-prix="30">
+                            Ajouter au panier +
+                        </button>
+                    </div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- ESPRIT ANNICK -->
+    <section id="esprit" class="section esprit">
+        <div class="section-entete">
+            <p class="surtitre">L'ESPRIT ANNICK</p>
+            <h2>Une expérience beauté tout en simplicité.</h2>
+            <p>
+                Une boutique pensée pour rendre votre expérience agréable,
+                de la découverte à la commande.
+            </p>
+       
+
+        <div class="avantages">
+            <article class="avantage-carte">
+                <span class="avantage-icone">✦</span>
+                <h3>Sélection beauté</h3>
+                <p>Découvrez notre sélection de produits de beauté.</p>
+            </article>
+
+            <article class="avantage-carte">
+                <span class="avantage-icone">♡</span>
+                <h3>Commande facile</h3>
+                <p>Ajoutez vos produits au panier et préparez votre commande.</p>
+            </article>
+
+            <article class="avantage-carte">
+                <span class="avantage-icone">✧</span>
+                <h3>Proximité</h3>
+                <p>Une boutique basée à Andapa, Madagascar.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- INFORMATIONS -->
+    <section id="ingredients" class="section ingredients">
+        <div class="section-entete">
+            <p class="surtitre">INFORMATIONS PRODUITS</p>
+            <h2>La transparence avant tout.</h2>
+            <p>
+                Les compositions, conseils d'utilisation et précautions
+                doivent être consultés sur l'emballage de chaque produit.
+            </p>
+        </div>
+
+        <div class="information-soin">
+            <span class="information-icone">✧</span>
+            <div>
+                <h3>Bien choisir ses soins</h3>
+                <p>
+                    Avant toute utilisation, vérifiez les ingrédients,
+                    les recommandations du fabricant et la compatibilité
+                    du produit avec votre peau.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEMOIGNAGES : DEUX CLIENTS SEULEMENT -->
+    <section id="avis" class="section avis">
+        <div class="section-entete">
+            <p class="surtitre">TÉMOIGNAGES</p>
+            <h2>Ce que nos clients pensent de nous</h2>
+            <p>Découvrez les expériences partagées par nos clients.</p>
+        </div>
+
+        <div class="avis-grille">
+
+            <article class="avis-carte">
+                <img src="temoin/temoin3.png"
+                     alt="Photo de BEANDAY Emile Lydio"
+                     loading="lazy">
+
+                <h3>BEANDAY Emile Lydio</h3>
+
+                <p>
+                    « Ma femme utilise les produits cosmétiques ANNICK
+                    et elle en est vraiment satisfaite. J'ai remarqué
+                    qu'elle apprécie beaucoup sa routine beauté et
+                    qu'elle prend plaisir à utiliser ces produits.
+                    Je suis heureux de la voir contente de ses achats.
+                    Merci ANNICK pour cette belle expérience ! »
+                </p>
+            </article>
+
+            <article class="avis-carte">
+                <img src="temoin/temoin2.png"
+                     alt="Photo de MADAME ANITA"
+                     loading="lazy">
+
+                <h3>MADAME ANITA</h3>
+
+                <p>
+                    « Très belle découverte ! J'aime la qualité
+                    des produits et leur présentation.
+                    Merci ANNICK pour cette belle expérience ! »
+                </p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- PANIER -->
+    <section id="panier" class="section panier">
+        <div class="section-entete">
+            <p class="surtitre">VOTRE SÉLECTION</p>
+            <h2>Votre panier 🛍</h2>
+        </div>
+
+        <div id="liste-panier" aria-live="polite">
+            Votre panier est vide.
+        </div>
+
+        <div class="panier-total">
+            <h3>
+                Total de votre sélection :
+                <span id="total">0,00 €</span>
+            </h3>
+
+            <button type="button" id="bouton-commander">
+                Continuer ma commande →
+            </button>
+        </div>
+    </section>
+
+    <!-- COMMANDE -->
+    <section id="commande" class="section commande">
+        <div class="section-entete">
+            <p class="surtitre">COMMANDE EXPRESS</p>
+            <h2>Préparez votre commande.</h2>
+            <p>
+                Complétez vos informations pour transmettre votre demande à ANNICK.
+            </p>
+        </div>
+
+        <form id="formulaire-commande">
+
+            <label for="nom-client">Votre nom complet</label>
+            <input type="text" id="nom-client"
+                   placeholder="Votre nom complet"
+                   autocomplete="name" required>
+
+            <label for="telephone-client">Votre téléphone</label>
+            <input type="tel" id="telephone-client"
+                   placeholder="Votre numéro de téléphone"
+                   autocomplete="tel" required>
+
+            <label for="adresse-client">Votre adresse</label>
+            <input type="text" id="adresse-client"
+                   placeholder="Votre adresse"
+                   autocomplete="street-address" required>
+
+            <label for="message-client">Message complémentaire</label>
+            <textarea id="message-client"
+                      placeholder="Votre message"></textarea>
+
+            <button type="submit">
+                Préparer ma commande sur WhatsApp ↗
+            </button>
+        </form>
+
+        <p class="note-commande">
+            Votre demande sera transmise pour confirmation.
+            Aucun paiement n'est effectué sur ce site.
+        </p>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <p class="surtitre">RESTONS EN CONTACT</p>
+        <h2>Bienvenue dans l'univers ANNICK.</h2>
+        <p>Retrouvez notre boutique à Andapa, Madagascar.</p>
+
+        <a href="https://wa.me/261328719846"
+           class="bouton"
+           target="_blank"
+           rel="noopener noreferrer">
+            Nous contacter sur WhatsApp ↗
+        </a>
+    </section>
+
+</main>
+
+<footer>
+    <h2>ANNICK<span>.</span></h2>
+    <p>L'élégance au naturel.</p>
+    <p>Andapa — Madagascar</p>
+
+    <div class="footer-liens">
+        <a href="#accueil">Accueil</a>
+        <a href="#produits">Produits</a>
+        <a href="#contact">Contact</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 ANNICK. Tous droits réservés.
+    </p>
+</footer>
+<a href="../../index.html" style="position:fixed;bottom:20px;left:20px;z-index:9999;padding:10px 16px;border-radius:30px;background:#333;color:#fff;font:600 14px sans-serif;text-decoration:none;">← Retour au portfolio</a>
+
+</body>
+</html>
+

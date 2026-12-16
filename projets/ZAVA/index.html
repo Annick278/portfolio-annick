@@ -1,0 +1,373 @@
+﻿
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="AGENCE IMMOBILIÈRE ZAVA à Andapa : découvrez nos maisons et appartements, estimez vos mensualités et réservez une visite.">
+
+    <meta name="theme-color" content="#1e293b">
+
+    <title>AGENCE IMMOBILIÈRE ZAVA | Andapa</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- MENU DE NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#accueil" class="logo">ZAVA<span>.</span></a>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#biens">Nos biens</a></li>
+                <li><a href="#agence">Notre agence</a></li>
+                <li><a href="#simulation">Simulation</a></li>
+                <li><a href="#reservation">Contact</a></li>
+            </ul>
+
+            <a href="#biens" class="btn btn-menu">Découvrir</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- ACCUEIL -->
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+                <span class="sur-titre">AGENCE IMMOBILIÈRE · ANDAPA</span>
+
+                <h1>
+                    Trouvez le bien
+                    <br>
+                    qui vous <span>ressemble.</span>
+                </h1>
+
+                <p>
+                    Découvrez une sélection de maisons,
+                    appartements et terrains.
+                    Votre futur commence ici.
+                </p>
+
+                <a href="#biens" class="btn">
+                    Explorer nos biens
+                </a>
+            </div>
+        </section>
+
+        <!-- BIENS IMMOBILIERS -->
+        <section class="biens" id="biens">
+
+            <div class="section-titre">
+                <span>NOTRE SÉLECTION</span>
+                <h2>Nos biens à la une</h2>
+                <p>Des propriétés sélectionnées pour vous.</p>
+            </div>
+
+            <div class="grille-biens">
+
+                <!-- BIEN 1 : VILLA -->
+                <article class="carte">
+
+                    <div class="galerie">
+                        <img
+                            id="photoPrincipale"
+                            src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900"
+                            alt="Villa contemporaine"
+                        >
+
+                        <div class="miniatures">
+                            <img
+                                src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900"
+                                alt="Vue extérieure de la villa"
+                                onclick="changerPhoto(this)"
+                            >
+
+                            <img
+                                src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                                alt="Intérieur de la villa"
+                                onclick="changerPhoto(this)"
+                            >
+
+                            <img
+                                src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+                                alt="Salon de la villa"
+                                onclick="changerPhoto(this)"
+                            >
+                        </div>
+                    </div>
+
+                    <div class="carte-contenu">
+                        <span class="type">À VENDRE</span>
+
+                        <h3>Villa contemporaine</h3>
+                        <p>Andapa · Madagascar</p>
+
+                        <div class="details">
+                            <span>180 m²</span>
+                            <span>4 chambres</span>
+                        </div>
+
+                        <h3 class="prix">250 000 Ar</h3>
+
+                        <a
+                            class="btn"
+                            href="https://wa.me/261328719846?text=Bonjour%2C%20je%20souhaite%20visiter%20la%20villa%20contemporaine."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Visiter ce bien
+                        </a>
+                    </div>
+                </article>
+
+                <!-- BIEN 2 : APPARTEMENT -->
+                <article class="carte">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900"
+                        alt="Appartement moderne"
+                    >
+
+                    <div class="carte-contenu">
+                        <span class="type">À VENDRE</span>
+
+                        <h3>Appartement moderne</h3>
+                        <p>Vohemara · Madagascar</p>
+
+                        <div class="details">
+                            <span>95 m²</span>
+                            <span>3 chambres</span>
+                        </div>
+
+                        <h3 class="prix">120 000 Ar</h3>
+
+                        <a
+                            class="btn"
+                            href="https://wa.me/261328719846?text=Bonjour%2C%20je%20souhaite%20visiter%20l%27appartement%20moderne."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Visiter ce bien
+                        </a>
+                    </div>
+                </article>
+
+                <!-- BIEN 3 : MAISON -->
+                <article class="carte">
+
+                    <img
+                        src="https://images.unsplash.com/photo-1600047509807-ba8f99d2cdde?w=900"
+                        alt="Maison familiale"
+                    >
+
+                    <div class="carte-contenu">
+                        <span class="type">À VENDRE</span>
+
+                        <h3>Maison familiale</h3>
+                        <p>Antalaha · Madagascar</p>
+
+                        <div class="details">
+                            <span>140 m²</span>
+                            <span>3 chambres</span>
+                        </div>
+
+                        <h3 class="prix">180 000 Ar</h3>
+
+                        <a
+                            class="btn"
+                            href="https://wa.me/261328719846?text=Bonjour%2C%20je%20souhaite%20visiter%20la%20maison%20familiale."
+                            target="_blank"
+                            rel="noopener"
+                        >
+                            Visiter ce bien
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- PRESENTATION DE L'AGENCE -->
+        <section class="agence" id="agence">
+
+            <div class="agence-texte">
+                <span>QUI SOMMES-NOUS ?</span>
+
+                <h2>Votre confiance, notre priorité.</h2>
+
+                <p>
+                    AGENCE IMMOBILIÈRE ZAVA vous accompagne
+                    dans vos projets immobiliers à Andapa,
+                    Vohemara, Sambava et Antalaha.
+                    Acheter, vendre ou trouver votre maison,
+                    nous sommes à vos côtés.
+                </p>
+
+                <a href="#reservation" class="btn">
+                    Parlons de votre projet
+                </a>
+            </div>
+
+            <img
+                src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900"
+                alt="Intérieur élégant d'une maison"
+            >
+
+        </section>
+
+        <!-- SIMULATEUR DE CREDIT -->
+        <section class="simulation" id="simulation">
+
+            <div class="section-titre">
+                <span>VOTRE PROJET</span>
+                <h2>Simulateur d'emprunt</h2>
+                <p>Estimez vos mensualités immobilières.</p>
+            </div>
+
+            <div class="simulateur">
+
+                <label for="montant">
+                    Montant de l'emprunt (Ar)
+                </label>
+
+                <input
+                    type="number"
+                    id="montant"
+                    min="1"
+                    value="100000"
+                    required
+                >
+
+                <label for="taux">
+                    Taux annuel (%)
+                </label>
+
+                <input
+                    type="number"
+                    id="taux"
+                    min="0"
+                    step="0.1"
+                    value="10"
+                    required
+                >
+
+                <label for="duree">
+                    Durée (années)
+                </label>
+
+                <input
+                    type="number"
+                    id="duree"
+                    min="1"
+                    value="15"
+                    required
+                >
+
+                <button
+                    type="button"
+                    onclick="calculerCredit()"
+                    class="btn"
+                >
+                    Calculer mes mensualités
+                </button>
+
+                <div id="resultat" aria-live="polite">
+                    Votre résultat apparaîtra ici.
+                </div>
+
+                <p class="note">
+                    Estimation indicative, hors assurance et frais bancaires.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- RESERVATION DE VISITE -->
+        <section class="reservation" id="reservation">
+
+            <div class="section-titre">
+                <span>PRENEZ RENDEZ-VOUS</span>
+                <h2>Réservez votre visite</h2>
+                <p>
+                    Remplissez le formulaire pour visiter
+                    votre futur logement.
+                </p>
+            </div>
+
+            <form id="formulaireVisite">
+
+                <label for="nom">Votre nom</label>
+                <input
+                    type="text"
+                    id="nom"
+                    placeholder="Votre nom complet"
+                    required
+                >
+
+                <label for="telephone">Votre téléphone</label>
+                <input
+                    type="tel"
+                    id="telephone"
+                    placeholder="Exemple : votre telephone"
+                    required
+                >
+
+                <label for="bien">Choisissez un bien</label>
+                <select id="bien" required>
+                    <option value="">Sélectionnez un bien</option>
+                    <option value="Villa contemporaine">
+                        Villa contemporaine
+                    </option>
+                    <option value="Appartement moderne">
+                        Appartement moderne
+                    </option>
+                    <option value="Maison familiale">
+                        Maison familiale
+                    </option>
+                </select>
+
+                <label for="dateVisite">Date de visite</label>
+                <input
+                    type="date"
+                    id="dateVisite"
+                    required
+                >
+
+                <button type="submit" class="btn">
+                    Réserver sur WhatsApp
+                </button>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- PIED DE PAGE -->
+    <footer>
+        <a href="#accueil" class="logo">ZAVA<span>.</span></a>
+
+        <p>
+            © 2026 AGENCE IMMOBILIÈRE ZAVA
+            - Tous droits réservés.
+        </p>
+
+        <a
+            class="lien-whatsapp"
+            href="https://wa.me/261328719846"
+            target="_blank"
+            rel="noopener"
+        >
+            Nous contacter sur WhatsApp
+        </a>
+    </footer>
+
+    <script src="script.js"></script>
+    <a href="../../index.html" style="position:fixed;bottom:20px;left:20px;z-index:9999;padding:10px 16px;border-radius:30px;background:#333;color:#fff;font:600 14px sans-serif;text-decoration:none;">← Retour au portfolio</a>
+
+</body>
+</html>
+
