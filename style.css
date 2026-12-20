@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+/* =====================================
+   COULEURS (inchangées)
+===================================== */
+
+:root {
+    --fond: #F8FAFC;
+    --fond-carte: #FFFFFF;
+    --violet: #7C3AED;
+    --violet-fonce: #6D28D9;
+    --violet-clair: #5B21B6;
+    --blanc: #1E293B;
+    --gris: #64748B;
+    --bordure: #E2E8F0;
+}
+
+/* RESET */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--fond);
+    color: var(--blanc);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font: inherit;
+}
+
+.container {
+    width: min(1150px, 90%);
+    margin: auto;
+}
+
+/* POLICES */
+
+h1, h2, h3, h4,
+.section-titre,
+.vision h2,
+.freelance h2,
+.chiffre strong,
+.etape-numero,
+.service-numero {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-weight: 800;
+}
+
+p, a, button, li, input, textarea, summary {
+    font-family: 'Inter', sans-serif;
+}
+
+/* HEADER */
+
+.header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.navigation {
+    min-height: 82px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo-lien {
+    display: inline-flex;
+    align-items: center;
+}
+
+.logo-img {
+    height: 45px;
+    width: auto;
+    display: block;
+    flex-shrink: 0;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--gris);
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: var(--violet);
+}
+
+.nav-links .nav-contact {
+    padding: 11px 19px;
+    border: 1px solid var(--violet);
+    border-radius: 30px;
+    color: var(--violet);
+}
+
+.menu-toggle {
+    display: none;
+    background: transparent;
+    border: none;
+    color: var(--blanc);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 0 110px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 85% 20%, rgba(124, 58, 237, 0.08), transparent 35%),
+        var(--fond);
+}
+
+.hero-grille {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.sur-titre,
+.petit-titre {
+    color: var(--violet);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.bonjour {
+    color: var(--gris);
+    margin-top: 24px;
+    font-size: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 76px);
+    line-height: 1.12;
+    font-weight: 900;
+    letter-spacing: -3px;
+    margin: 12px 0 20px;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--violet);
+}
+
+.hero h2 {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.hero h2 span {
+    display: block;
+    color: var(--violet);
+}
+
+.hero-description {
+    max-width: 560px;
+    color: var(--gris);
+    font-size: 15px;
+}
+
+.hero-boutons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 23px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: 0.3s;
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.btn-principal {
+    background: var(--violet-fonce);
+    color: #FFFFFF;
+}
+
+.btn-principal:hover {
+    background: var(--violet);
+}
+
+.btn-secondaire {
+    border: 1px solid var(--bordure);
+    color: var(--blanc);
+    background: #FFFFFF;
+}

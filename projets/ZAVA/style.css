@@ -1,0 +1,563 @@
+
+/* ==============================
+   1. PARAMETRES GENERAUX
+============================== */
+
+:root {
+    --ardoise: #1e293b;
+    --ardoise-fonce: #111827;
+    --laiton: #b45309;
+    --laiton-clair: #d97706;
+    --blanc: #ffffff;
+    --gris: #64748b;
+    --fond: #f1f5f9;
+    --bordure: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: var(--ardoise);
+    background: var(--blanc);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ==============================
+   2. MENU
+============================== */
+
+header {
+    background: var(--ardoise);
+    padding: 18px 8%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    color: var(--blanc);
+    font-size: 30px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: var(--laiton-clair);
+}
+
+.navbar ul {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+}
+
+.navbar ul a {
+    color: var(--blanc);
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar ul a:hover {
+    color: var(--laiton-clair);
+}
+
+/* ==============================
+   3. BOUTONS
+============================== */
+
+.btn {
+    display: inline-block;
+    padding: 13px 24px;
+    background: var(--laiton);
+    color: var(--blanc);
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #92400e;
+    transform: translateY(-3px);
+}
+
+button {
+    font-family: inherit;
+}
+
+/* ==============================
+   4. ACCUEIL
+============================== */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(30, 41, 59, 0.94),
+            rgba(30, 41, 59, 0.45)
+        ),
+        url("https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=1600")
+        center/cover no-repeat;
+    color: var(--blanc);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.sur-titre {
+    color: var(--laiton-clair);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 6vw, 60px);
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: var(--laiton-clair);
+}
+
+.hero p {
+    max-width: 550px;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #e2e8f0;
+}
+
+/* ==============================
+   5. TITRES DES SECTIONS
+============================== */
+
+.section-titre {
+    text-align: center;
+    margin: 0 auto 45px;
+    max-width: 700px;
+}
+
+.section-titre > span {
+    color: var(--laiton);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.section-titre h2 {
+    font-size: 38px;
+    margin: 12px 0;
+    line-height: 1.2;
+}
+
+.section-titre p {
+    color: var(--gris);
+}
+
+/* ==============================
+   6. BIENS IMMOBILIERS
+============================== */
+
+.biens {
+    padding: 90px 8%;
+    background: var(--blanc);
+}
+
+.grille-biens {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    align-items: start;
+}
+
+.carte {
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 35px rgba(15, 23, 42, 0.13);
+}
+
+.carte > img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    display: block;
+}
+
+.carte-contenu {
+    padding: 22px;
+}
+
+.type {
+    color: var(--laiton);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.carte h3:not(.prix) {
+    margin: 10px 0;
+    font-size: 21px;
+}
+
+.carte p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+.details {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 18px 0;
+    padding: 14px 0;
+    border-top: 1px solid var(--bordure);
+    border-bottom: 1px solid var(--bordure);
+    font-size: 13px;
+    color: var(--gris);
+}
+
+.prix {
+    color: var(--laiton);
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+
+.carte .btn {
+    text-align: center;
+}
+
+/* ==============================
+   7. GALERIE PHOTOS
+============================== */
+
+.galerie {
+    width: 100%;
+}
+
+.galerie > img {
+    width: 100%;
+    height: 230px;
+    display: block;
+    object-fit: cover;
+}
+
+.miniatures {
+    display: flex;
+    gap: 8px;
+    padding: 10px;
+}
+
+.miniatures img {
+    width: 33.33%;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.miniatures img:hover {
+    opacity: 0.75;
+    transform: scale(1.03);
+}
+
+/* ==============================
+   8. PRESENTATION DE L'AGENCE
+============================== */
+
+.agence {
+    padding: 90px 10%;
+    background: var(--fond);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.agence-texte > span {
+    color: var(--laiton);
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.agence h2 {
+    font-size: 38px;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.agence p {
+    color: var(--gris);
+    line-height: 1.9;
+    margin-bottom: 25px;
+}
+
+.agence img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/* ==============================
+   9. SIMULATEUR DE CREDIT
+============================== */
+
+.simulation {
+    padding: 90px 20px;
+    background: var(--blanc);
+}
+
+.simulateur {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: var(--fond);
+    border-radius: 12px;
+    border: 1px solid var(--bordure);
+}
+
+.simulateur label,
+#formulaireVisite label {
+    display: block;
+    margin: 18px 0 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.simulateur input,
+#formulaireVisite input,
+#formulaireVisite select {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    background: var(--blanc);
+    font-size: 15px;
+    font-family: inherit;
+}
+
+.simulateur input:focus,
+#formulaireVisite input:focus,
+#formulaireVisite select:focus {
+    outline: 2px solid var(--laiton-clair);
+    border-color: var(--laiton);
+}
+
+.simulateur button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+#resultat {
+    margin-top: 25px;
+    padding: 20px;
+    background: var(--blanc);
+    border-left: 4px solid var(--laiton);
+    border-radius: 5px;
+    font-weight: bold;
+    line-height: 1.8;
+}
+
+.note {
+    margin-top: 15px;
+    color: var(--gris);
+    font-size: 12px;
+}
+
+/* ==============================
+   10. RESERVATION
+============================== */
+
+.reservation {
+    padding: 90px 20px;
+    background: var(--fond);
+}
+
+#formulaireVisite {
+    max-width: 550px;
+    margin: auto;
+    padding: 35px;
+    background: var(--blanc);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    box-shadow: 0 8px 30px rgba(15, 23, 42, 0.07);
+}
+
+#formulaireVisite button {
+    width: 100%;
+    margin-top: 25px;
+}
+
+/* ==============================
+   11. PIED DE PAGE
+============================== */
+
+footer {
+    padding: 35px 20px;
+    background: var(--ardoise-fonce);
+    color: var(--blanc);
+    text-align: center;
+}
+
+footer p {
+    margin: 12px 0;
+    color: #cbd5e1;
+    font-size: 13px;
+}
+
+.lien-whatsapp {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--laiton-clair);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+/* ==============================
+   12. RESPONSIVE TABLETTE
+============================== */
+
+@media (max-width: 1000px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .grille-biens {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* ==============================
+   13. RESPONSIVE TELEPHONE
+============================== */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 18px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 18px;
+    }
+
+    .navbar ul a {
+        font-size: 13px;
+    }
+
+    .btn-menu {
+        display: none;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .biens,
+    .simulation,
+    .reservation {
+        padding: 65px 6%;
+    }
+
+    .grille-biens {
+        grid-template-columns: 1fr;
+    }
+
+    .section-titre h2 {
+        font-size: 29px;
+    }
+
+    .agence {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 30px;
+    }
+
+    .agence h2 {
+        font-size: 30px;
+    }
+
+    .agence img {
+        height: 270px;
+    }
+
+    .simulateur,
+    #formulaireVisite {
+        padding: 23px;
+    }
+}
+
+/* ==============================
+   14. ACCESSIBILITE
+============================== */
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 3px solid var(--laiton-clair);
+    outline-offset: 3px;
+}
