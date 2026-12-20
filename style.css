@@ -582,7 +582,7 @@ p, a, button, li, input, textarea, summary {
     position: absolute;
     top: 25px;
     right: 28px;
-    color: #CBD5E1;
+    color: var(--violet);
     font-size: 27px;
     font-weight: 900;
 }
