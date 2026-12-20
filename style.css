@@ -1085,3 +1085,124 @@ p, a, button, li, input, textarea, summary {
         flex-direction: column;
     }
 }
+/* =====================================
+   TEXTES PLUS GRANDS
+===================================== */
+
+body {
+    font-size: 17px;
+}
+
+.nav-links a {
+    font-size: 15px;
+}
+
+.sur-titre,
+.petit-titre,
+.section-titre > span {
+    font-size: 14px;
+}
+
+.bonjour {
+    font-size: 20px;
+}
+
+.hero h2 {
+    font-size: 24px;
+}
+
+.hero-description {
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.btn {
+    font-size: 15px;
+    padding: 15px 26px;
+}
+
+.technologies span,
+.tags span {
+    font-size: 13px;
+}
+
+.chiffre span {
+    font-size: 14px;
+}
+
+.section-titre p,
+.vision p,
+.freelance p {
+    font-size: 17px;
+}
+
+.apropos-texte p {
+    font-size: 17px;
+}
+
+.service p,
+.etape p,
+.competence p,
+.projet p,
+.formation-carte p,
+.faq-item p {
+    font-size: 15.5px;
+}
+
+.service h3,
+.etape h3,
+.competence h3 {
+    font-size: 20px;
+}
+
+.competence > span,
+.statut {
+    font-size: 13px;
+}
+
+.projet-categorie {
+    font-size: 12px;
+}
+
+.projet > a {
+    font-size: 15px;
+}
+
+.contact-carte p {
+    font-size: 14px;
+}
+
+.formulaire label {
+    font-size: 14px;
+}
+
+.formulaire input,
+.formulaire textarea {
+    font-size: 16px;
+}
+
+.faq-item summary {
+    font-size: 16px;
+}
+
+.footer p {
+    font-size: 14px;
+}
+
+/* Tablette : on garde le menu compact */
+@media (max-width: 900px) {
+    .nav-links a {
+        font-size: 13px;
+    }
+}
+
+/* Mobile : menu déroulant lisible */
+@media (max-width: 700px) {
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+}
