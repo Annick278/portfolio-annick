@@ -1206,3 +1206,29 @@ body {
         font-size: 16px;
     }
 }
+/* FOOTER SOMBRE */
+
+.footer {
+    background: #0B1120;
+    border-top: none;
+    padding: 50px 0;
+}
+
+.footer p {
+    color: #CBD5E1;
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.footer-signature {
+    color: #A78BFA !important;
+    font-weight: 500;
+}
+
+.footer-contenu {
+    gap: 24px;
+}
+
+.footer .logo-img {
+    height: 40px;
+}
