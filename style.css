@@ -224,3 +224,867 @@ p, a, button, li, input, textarea, summary {
     color: var(--blanc);
     background: #FFFFFF;
 }
+
+.btn-secondaire:hover {
+    border-color: var(--violet);
+    color: var(--violet);
+}
+
+.technologies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 32px;
+}
+
+.technologies span,
+.tags span {
+    color: var(--violet-clair);
+    background: #F5F3FF;
+    border: 1px solid #DDD6FE;
+    border-radius: 5px;
+    padding: 6px 12px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* =====================================
+   PORTRAIT — CADRE INCHANGÉ
+===================================== */
+
+.hero-visuel {
+    position: relative;
+    max-width: 390px;
+    width: 100%;
+    margin: auto;
+}
+
+.portrait-cadre {
+    position: relative;
+    width: 100%;
+    height: 460px;
+    overflow: hidden;
+    border-radius: 190px 190px 30px 30px;
+    border: 2px solid var(--violet);
+    background: #F1F5F9;
+}
+
+.portrait-cadre img {
+    position: absolute;
+    z-index: 2;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.portrait-placeholder {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    color: var(--blanc);
+}
+
+.portrait-placeholder span {
+    font-size: 40px;
+    font-weight: 900;
+}
+
+.portrait-placeholder small {
+    color: var(--violet);
+}
+
+.flottant {
+    position: absolute;
+    padding: 13px 17px;
+    border: 1px solid var(--bordure);
+    border-radius: 10px;
+    background: #FFFFFF;
+    color: var(--blanc);
+    font-size: 12px;
+    font-weight: 700;
+    box-shadow: 0 15px 35px rgba(30, 41, 59, 0.10);
+}
+
+.flottant-un {
+    top: 25%;
+    left: -65px;
+}
+
+.flottant-deux {
+    bottom: 20%;
+    right: -65px;
+}
+
+/* CHIFFRES */
+
+.chiffres {
+    background: #FFFFFF;
+    border-top: 1px solid var(--bordure);
+    border-bottom: 1px solid var(--bordure);
+    padding: 45px 0;
+}
+
+.chiffres-grille {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    text-align: center;
+}
+
+.chiffre strong {
+    display: block;
+    font-size: clamp(32px, 4vw, 46px);
+    color: var(--violet);
+    line-height: 1.2;
+}
+
+.chiffre span {
+    color: var(--gris);
+    font-size: 12px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* VISION */
+
+.vision {
+    padding: 75px 0;
+    text-align: center;
+    background: #FFFFFF;
+    border-top: 1px solid var(--bordure);
+    border-bottom: 1px solid var(--bordure);
+}
+
+.vision h2 {
+    max-width: 750px;
+    margin: 20px auto;
+    font-size: clamp(24px, 4vw, 38px);
+    line-height: 1.4;
+}
+
+.vision h2 span {
+    color: var(--violet);
+}
+
+.vision p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 100px 0;
+}
+
+.section-fond {
+    background: #F1F5F9;
+}
+
+.section-titre {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-titre > span {
+    color: var(--violet);
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.section-titre h2 {
+    font-size: clamp(28px, 4vw, 42px);
+    margin: 12px 0;
+    line-height: 1.3;
+}
+
+.section-titre h2 strong {
+    color: var(--violet);
+}
+
+.section-titre p {
+    color: var(--gris);
+    font-size: 14px;
+}
+
+/* =====================================
+   A PROPOS — CADRE PHOTO INCHANGÉ
+===================================== */
+
+.apropos-grille {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.apropos-image {
+    position: relative;
+    height: 400px;
+    max-width: 350px;
+    width: 100%;
+    background: #F1F5F9;
+    border: 1px solid var(--violet);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.apropos-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-decor {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    background: var(--violet-fonce);
+    color: #FFFFFF;
+    font-weight: 900;
+}
+
+.apropos-texte h3 {
+    font-size: 29px;
+    margin: 15px 0;
+}
+
+.apropos-texte p {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 17px;
+}
+
+.apropos-texte .btn {
+    margin-top: 10px;
+}
+
+/* SERVICES */
+
+.grille-services {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service {
+    padding: 30px 25px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 13px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+}
+
+.service:hover,
+.etape:hover {
+    transform: translateY(-6px);
+    border-color: var(--violet);
+}
+
+.service-numero {
+    color: var(--violet);
+    font-size: 13px;
+    letter-spacing: 1px;
+}
+
+.service h3 {
+    font-size: 18px;
+    margin: 12px 0 8px;
+}
+
+.service p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* COMPETENCES */
+
+.grille-competences {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.competence {
+    padding: 27px;
+    border: 1px solid var(--bordure);
+    background: var(--fond-carte);
+    border-radius: 13px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+}
+
+.competence:hover,
+.projet:hover,
+.contact-carte:hover {
+    transform: translateY(-6px);
+    border-color: var(--violet);
+}
+
+.competence-icone {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: #F5F3FF;
+    color: var(--violet);
+    font-weight: 900;
+    font-size: 17px;
+}
+
+.competence h3 {
+    margin: 16px 0 5px;
+    font-size: 17px;
+}
+
+.competence p {
+    color: var(--gris);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.competence > span {
+    color: var(--violet);
+    font-size: 11px;
+    font-weight: 700;
+}
+
+/* PROJETS */
+
+.grille-projets {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.projet {
+    position: relative;
+    padding: 32px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 15px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+}
+
+.projet-numero {
+    position: absolute;
+    top: 25px;
+    right: 28px;
+    color: #CBD5E1;
+    font-size: 27px;
+    font-weight: 900;
+}
+
+.projet-icone {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    background: #F5F3FF;
+    color: var(--violet);
+    border-radius: 12px;
+    font-size: 25px;
+    margin-bottom: 22px;
+}
+
+.projet-categorie {
+    color: var(--violet);
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.3px;
+}
+
+.projet h3 {
+    font-size: 23px;
+    margin: 9px 0;
+}
+
+.projet p {
+    color: var(--gris);
+    font-size: 13px;
+    min-height: 50px;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 20px 0;
+}
+
+.tags span {
+    padding: 5px 9px;
+}
+
+.projet > a {
+    display: inline-block;
+    margin-top: 5px;
+    color: var(--violet);
+    font-size: 13px;
+    font-weight: 800;
+}
+
+/* PROCESSUS */
+
+.grille-processus {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.etape {
+    padding: 30px 25px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 13px;
+    transition: 0.3s;
+}
+
+.etape-numero {
+    display: block;
+    font-size: 34px;
+    color: #DDD6FE;
+    line-height: 1;
+    margin-bottom: 14px;
+}
+
+.etape h3 {
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.etape p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* FORMATION */
+
+.formation-carte {
+    max-width: 800px;
+    margin: auto;
+    padding: 35px;
+    display: flex;
+    align-items: flex-start;
+    gap: 25px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+}
+
+.formation-icone {
+    font-size: 35px;
+    color: var(--violet);
+}
+
+.statut {
+    color: var(--violet);
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.formation-carte h3 {
+    font-size: 24px;
+    margin: 7px 0;
+}
+
+.formation-carte h4 {
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.formation-carte p {
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* FREELANCE */
+
+.freelance {
+    padding: 90px 0;
+    text-align: center;
+    background: #F5F3FF;
+    border-top: 1px solid #DDD6FE;
+    border-bottom: 1px solid #DDD6FE;
+}
+
+.freelance-contenu {
+    max-width: 780px;
+}
+
+.freelance h2 {
+    font-size: clamp(29px, 5vw, 44px);
+    line-height: 1.3;
+    margin: 20px 0;
+}
+
+.freelance h2 span {
+    color: var(--violet);
+}
+
+.freelance p {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* CONTACT */
+
+.contact-grille {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.contact-carte {
+    text-align: center;
+    padding: 30px 15px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 13px;
+    transition: 0.3s;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+}
+
+.contact-carte > span {
+    font-size: 27px;
+    color: var(--violet);
+}
+
+.contact-carte h3 {
+    margin: 13px 0 5px;
+}
+
+.contact-carte p {
+    color: var(--gris);
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+/* FORMULAIRE */
+
+.formulaire {
+    max-width: 800px;
+    margin: 45px auto 0;
+    padding: 35px;
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(30, 41, 59, 0.03);
+    display: grid;
+    gap: 18px;
+}
+
+.formulaire h3 {
+    font-size: 22px;
+}
+
+.formulaire label {
+    display: grid;
+    gap: 7px;
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--blanc);
+}
+
+.champ-ligne {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.formulaire input,
+.formulaire textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid var(--bordure);
+    border-radius: 8px;
+    background: var(--fond);
+    color: var(--blanc);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+    resize: vertical;
+}
+
+.formulaire input:focus,
+.formulaire textarea:focus {
+    border-color: var(--violet);
+    background: #FFFFFF;
+}
+
+.formulaire .btn {
+    justify-self: start;
+}
+
+/* FAQ */
+
+.faq-contenu {
+    max-width: 800px;
+}
+
+.faq-item {
+    background: var(--fond-carte);
+    border: 1px solid var(--bordure);
+    border-radius: 12px;
+    margin-bottom: 14px;
+    transition: 0.3s;
+}
+
+.faq-item[open] {
+    border-color: var(--violet);
+}
+
+.faq-item summary {
+    padding: 18px 22px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "+";
+    color: var(--violet);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.faq-item[open] summary::after {
+    content: "−";
+}
+
+.faq-item p {
+    padding: 0 22px 20px;
+    color: var(--gris);
+    font-size: 13px;
+}
+
+/* FOOTER */
+
+.footer {
+    padding: 30px 0;
+    background: #FFFFFF;
+    border-top: 1px solid var(--bordure);
+}
+
+.footer-contenu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer .logo-img {
+    height: 36px;
+}
+
+.footer p {
+    color: var(--gris);
+    font-size: 12px;
+}
+
+.footer-signature {
+    color: var(--violet) !important;
+    font-weight: 700;
+}
+
+/* ANIMATION AU SCROLL */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: none;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .nav-links {
+        gap: 13px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-grille {
+        gap: 35px;
+    }
+
+    .flottant-un {
+        left: -20px;
+    }
+
+    .flottant-deux {
+        right: -20px;
+    }
+
+    .apropos-grille {
+        gap: 35px;
+    }
+
+    .grille-services,
+    .grille-processus {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+
+    .navigation {
+        min-height: 72px;
+    }
+
+    .logo-img {
+        height: 38px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        padding: 25px;
+        flex-direction: column;
+        align-items: stretch;
+        background: #FFFFFF;
+        border-bottom: 1px solid var(--bordure);
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+        padding: 8px;
+    }
+
+    .hero {
+        padding: 70px 0;
+    }
+
+    .hero-grille,
+    .apropos-grille {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 53px;
+    }
+
+    .hero-visuel {
+        margin-top: 30px;
+        max-width: 310px;
+    }
+
+    .portrait-cadre {
+        height: 380px;
+    }
+
+    .flottant {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .chiffres-grille {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+
+    .grille-competences {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grille-projets {
+        grid-template-columns: 1fr;
+    }
+
+    .apropos-image {
+        margin: auto;
+        max-width: 310px;
+    }
+
+    .contact-grille,
+    .champ-ligne {
+        grid-template-columns: 1fr;
+    }
+
+    .formation-carte,
+    .formulaire {
+        padding: 25px;
+    }
+
+    .footer-contenu {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+@media (max-width: 520px) {
+
+    .grille-services,
+    .grille-processus {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 420px) {
+
+    .grille-competences {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 44px;
+    }
+
+    .hero-boutons {
+        flex-direction: column;
+    }
+
+    .hero-boutons .btn {
+        width: 100%;
+    }
+
+    .projet {
+        padding: 24px;
+    }
+
+    .formation-carte {
+        flex-direction: column;
+    }
+}
