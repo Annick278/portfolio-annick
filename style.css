@@ -655,11 +655,10 @@ p, a, button, li, input, textarea, summary {
 .etape-numero {
     display: block;
     font-size: 34px;
-    color: #DDD6FE;
+    color: var(--violet);
     line-height: 1;
     margin-bottom: 14px;
 }
-
 .etape h3 {
     font-size: 17px;
     margin-bottom: 8px;
