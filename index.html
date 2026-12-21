@@ -1,14 +1,19 @@
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfolio de KALO Marie Annick, développeuse web en formation, passionnée par le développement web et l'intelligence artificielle.">
-    <meta name="theme-color" content="#7C3AED">
-    <title>ANNICK | Développeuse Web & IA</title>
+
+    <meta name="description" content="KALO Marie Annick, développeuse web en formation : sites vitrines, landing pages et boutiques en ligne simples pour les petites entreprises.">
+
+    <meta name="theme-color" content="#d97706">
+
+    <title>Annick Kalo | Sites web pour petites entreprises</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
@@ -16,7 +21,6 @@
 
 <body>
 
-<!-- HEADER -->
 <header class="header">
     <div class="container navigation">
 
@@ -24,15 +28,17 @@
             <img src="images/logo-annick.png" alt="Logo ANNICK" class="logo-img">
         </a>
 
-        <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Ouvrir le menu"
+            aria-expanded="false"
+            aria-controls="navLinks">☰</button>
 
         <nav class="nav-links" id="navLinks">
             <a href="#accueil">Accueil</a>
-            <a href="#projets">Projets</a>
-            <a href="#apropos">À propos</a>
             <a href="#services">Services</a>
-            <a href="#processus">Processus</a>
-            <a href="#formation">Formation</a>
+            <a href="#projets">Projets</a>
+            <a href="#processus">Méthode</a>
+            <a href="#apropos">À propos</a>
             <a href="#contact" class="nav-contact">Me contacter ↗</a>
         </nav>
 
@@ -41,13 +47,12 @@
 
 <main>
 
-<!-- ACCUEIL -->
 <section class="hero" id="accueil">
     <div class="container hero-grille">
 
         <div class="hero-contenu">
 
-            <span class="sur-titre">✦ DE L'IDÉE AU CODE, DU CODE AU PRODUIT</span>
+            <span class="sur-titre">✦ SITES WEB POUR PETITES ENTREPRISES</span>
 
             <p class="bonjour">Bonjour, je suis</p>
 
@@ -57,19 +62,24 @@
             </h1>
 
             <h2>
-                Future Développeuse Web
-                <span>Passionnée par l'IA</span>
+                Un site web qui donne envie
+                <span>de vous contacter</span>
             </h2>
 
             <p class="hero-description">
-                Je me forme au développement web chez DEV IA SCHOOL et je transforme
-                progressivement mes idées en sites web modernes, soignés et utiles
-                pour de futurs clients.
+                Développeuse web en formation, je crée des sites vitrines,
+                des landing pages et des boutiques en ligne simples,
+                faciles à consulter sur téléphone comme sur ordinateur.
             </p>
 
             <div class="hero-boutons">
-                <a href="#projets" class="btn btn-principal">Découvrir mes projets ↗</a>
-                <a href="#contact" class="btn btn-secondaire">Me contacter</a>
+                <a href="#contact" class="btn btn-principal">
+                    Parler de mon projet ↗
+                </a>
+
+                <a href="#projets" class="btn btn-secondaire">
+                    Voir mes réalisations
+                </a>
             </div>
 
             <div class="technologies">
@@ -90,46 +100,73 @@
 
                 <div class="portrait-placeholder">
                     <span>ANNICK</span>
-                    <small>Future Développeuse Web</small>
+                    <small>Développeuse web en formation</small>
                 </div>
             </div>
 
-            <div class="flottant flottant-un">💻 Code & Créativité</div>
-            <div class="flottant flottant-deux">🤖 Intelligence artificielle</div>
+            <div class="flottant flottant-un">
+                📱 Adapté au mobile
+            </div>
+
+            <div class="flottant flottant-deux">
+                💬 Contact direct
+            </div>
 
         </div>
 
     </div>
 </section>
 
+<section class="section section-fond" id="services">
+    <div class="container">
 
-<!-- CHIFFRES -->
-<section class="chiffres">
-    <div class="container chiffres-grille">
-
-        <div class="chiffre">
-            <strong data-compteur="4">4</strong>
-            <span>Projets réalisés</span>
+        <div class="section-titre">
+            <span>MES SERVICES</span>
+            <h2>Ce que je peux <strong>créer pour vous</strong></h2>
+            <p>Choisissez la formule qui correspond à votre activité.</p>
         </div>
 
-        <div class="chiffre">
-            <strong data-compteur="9">9</strong>
-            <span>Outils en apprentissage</span>
-        </div>
+        <div class="grille-services">
 
-        <div class="chiffre">
-            <strong data-compteur="3">3</strong>
-            <span>Langages web</span>
-        </div>
+            <article class="service">
+                <span class="service-numero">01</span>
+                <h3>Site vitrine</h3>
+                <p>
+                    Pour les commerces et indépendants.
+                    Présentation de l'activité, des services et des coordonnées.
+                </p>
+            </article>
 
-        <div class="chiffre">
-            <strong>IA</strong>
-            <span>Au cœur de ma formation</span>
-        </div>
+            <article class="service">
+                <span class="service-numero">02</span>
+                <h3>Landing page</h3>
+                <p>
+                    Pour lancer une offre. Une seule page avec vos arguments
+                    et un bouton de contact.
+                </p>
+            </article>
 
+            <article class="service">
+                <span class="service-numero">03</span>
+                <h3>Boutique en ligne simple</h3>
+                <p>
+                    Pour vendre vos produits. Catalogue, panier et commandes
+                    envoyées sur WhatsApp.
+                </p>
+            </article>
+
+            <article class="service">
+                <span class="service-numero">04</span>
+                <h3>Site de réservation directe</h3>
+                <p>
+                    Pour les résidences et hébergements. Photos, équipements,
+                    tarif et demande de réservation par WhatsApp.
+                </p>
+            </article>
+
+        </div>
     </div>
 </section>
-
 
 <!-- PROJETS -->
 <section class="section" id="projets">
@@ -137,358 +174,264 @@
 
         <div class="section-titre">
             <span>PROJETS SÉLECTIONNÉS</span>
-            <h2>Mes derniers <strong>projets</strong></h2>
-            <p>Des sites web à identité unique, construits pas à pas.</p>
+            <h2>Mes <strong>réalisations</strong></h2>
+            <p>
+                Quatre projets construits pendant mon apprentissage.
+                Ouvrez-les pour les essayer.
+            </p>
         </div>
 
         <div class="grille-projets">
 
             <article class="projet">
                 <div class="projet-numero">01</div>
-                <div class="projet-icone">💻</div>
-                <span class="projet-categorie">INFORMATIQUE • TECHNOLOGIE</span>
-                <h3>BANDE INFO</h3>
-                <p>Site vitrine consacré à l'informatique, à la technologie et aux services numériques.</p>
-                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-                <a href="projets/bande-info/index.html" target="_blank" rel="noopener"></a>
+                <img src="images/projets/annick.png"
+                     alt="Aperçu du projet ANNICK"
+                     class="projet-image">
+
+                <span class="projet-categorie">BOUTIQUE DE BEAUTÉ</span>
+                <h3>ANNICK</h3>
+
+                <p>
+                    <strong>Besoin :</strong> présenter des produits de beauté
+                    et recevoir des commandes.<br>
+                    <strong>Solution :</strong> une boutique avec panier
+                    et commande par WhatsApp.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="projets/ANNICK/index.html"
+                    target="_blank" rel="noopener">
+                    Voir le site →
+                </a>
             </article>
 
             <article class="projet">
                 <div class="projet-numero">02</div>
-                <div class="projet-icone">🍰</div>
-                <span class="projet-categorie">PÂTISSERIE ARTISANALE</span>
-                <h3>STESCIE</h3>
-                <p>Site vitrine d'une pâtisserie artisanale située à Andapa.</p>
-                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-              <a href="projets/stescie/index.html" target="_blank" rel="noopener"></a>
+                <img src="images/projets/zava.png"
+                     alt="Aperçu du projet AGENCE ZAVA"
+                     class="projet-image">
+
+                <span class="projet-categorie">AGENCE IMMOBILIÈRE</span>
+                <h3>AGENCE ZAVA</h3>
+
+                <p>
+                    <strong>Besoin :</strong> montrer des biens et aider
+                    à estimer un budget.<br>
+                    <strong>Solution :</strong> des fiches de biens
+                    et un simulateur de crédit.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="projets/zava/index.html"
+                    target="_blank" rel="noopener">
+                    Voir le site →
+                </a>
             </article>
 
             <article class="projet">
                 <div class="projet-numero">03</div>
-                <div class="projet-icone">🏡</div>
-                <span class="projet-categorie">AGENCE IMMOBILIÈRE</span>
-                <h3>AGENCE ZAVA</h3>
-                <p>Site immobilier avec présentation des biens et simulateur de crédit.</p>
-                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-                <a href="projets/zava/index.html" target="_blank" rel="noopener"></a>
+                <img src="images/projets/stescie.png"
+                     alt="Aperçu du projet STESCIE"
+                     class="projet-image">
+
+                <span class="projet-categorie">PÂTISSERIE ARTISANALE</span>
+                <h3>STESCIE</h3>
+
+                <p>
+                    <strong>Besoin :</strong> faire connaître une pâtisserie
+                    artisanale à Andapa.<br>
+                    <strong>Solution :</strong> un site vitrine pour
+                    présenter l'activité.
+                </p>
+
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
+
+                <a href="projets/stescie/index.html"
+                    target="_blank" rel="noopener">
+                    Voir le site →
+                </a>
             </article>
 
             <article class="projet">
                 <div class="projet-numero">04</div>
-                <div class="projet-icone">🌿</div>
-                <span class="projet-categorie">BOUTIQUE DE BEAUTÉ</span>
-                <h3>ANNICK</h3>
-                <p>Boutique en ligne avec présentation des produits, panier et commandes WhatsApp.</p>
-                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-               <a href="projets/annick-produit/index.html" target="_blank" rel="noopener"></a>
-            </article>
+                <img src="images/projets/bande-info.png"
+                     alt="Aperçu du projet BANDE INFO"
+                     class="projet-image">
 
-        </div>
-    </div>
-</section>
-
-
-<!-- VISION -->
-<section class="vision">
-    <div class="container vision-contenu">
-        <span class="petit-titre">MA VISION</span>
-        <h2>« Coder aujourd'hui. Créer demain. <span>Réussir grâce à l'IA.</span> »</h2>
-        <p>Apprendre, expérimenter et construire mon avenir dans le numérique.</p>
-    </div>
-</section>
-
-
-<!-- A PROPOS -->
-<section class="section" id="apropos">
-    <div class="container">
-
-        <div class="section-titre">
-            <span>QUI SUIS-JE ?</span>
-            <h2>À propos de <strong>moi</strong></h2>
-        </div>
-
-        <div class="apropos-grille">
-
-            <div class="apropos-image">
-                <img src="images/annick.png"
-                    alt="Photo de Annick"
-                    onerror="this.style.display='none'">
-
-                <div class="image-decor">&lt;/&gt;</div>
-            </div>
-
-            <div class="apropos-texte">
-
-                <span class="petit-titre">MON HISTOIRE</span>
-
-                <h3>Je suis KALO Marie Annick</h3>
+                <span class="projet-categorie">INFORMATIQUE • TECHNOLOGIE</span>
+                <h3>BANDE INFO</h3>
 
                 <p>
-                    Je suis une passionnée de technologie et de création numérique.
-                    Actuellement en formation chez DEV IA SCHOOL, je développe
-                    progressivement mes compétences en HTML, CSS et JavaScript.
+                    <strong>Besoin :</strong> présenter des services
+                    informatiques et numériques.<br>
+                    <strong>Solution :</strong> un site vitrine consacré
+                    à la technologie.
                 </p>
 
-                <p>
-                    Je découvre également les outils d'intelligence artificielle pour
-                    apprendre à concevoir des sites web modernes et des projets innovants.
-                </p>
+                <div class="tags">
+                    <span>HTML</span>
+                    <span>CSS</span>
+                    <span>JavaScript</span>
+                </div>
 
-                <p>
-                    Mon objectif est de devenir développeuse web, réaliser des projets
-                    professionnels et proposer mes services à de futurs clients.
-                </p>
-
-                <a href="#contact" class="btn btn-principal">Discutons ensemble ↗</a>
-
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-<!-- SERVICES -->
-<section class="section section-fond" id="services">
-    <div class="container">
-
-        <div class="section-titre">
-            <span>MES SERVICES</span>
-            <h2>Ce que je peux <strong>créer pour vous</strong></h2>
-            <p>Des sites web modernes, pensés pour votre activité.</p>
-        </div>
-
-        <div class="grille-services">
-
-            <article class="service">
-                <span class="service-numero">01</span>
-                <h3>Sites vitrines</h3>
-                <p>Un site clair et élégant pour présenter votre activité, vos produits ou vos services.</p>
-            </article>
-
-            <article class="service">
-                <span class="service-numero">02</span>
-                <h3>Boutiques en ligne</h3>
-                <p>Présentation des produits, panier et commandes simplifiées via WhatsApp.</p>
-            </article>
-
-            <article class="service">
-                <span class="service-numero">03</span>
-                <h3>Pages interactives</h3>
-                <p>Animations, simulateurs et fonctionnalités JavaScript pour une expérience vivante.</p>
-            </article>
-
-            <article class="service">
-                <span class="service-numero">04</span>
-                <h3>Création assistée par IA</h3>
-                <p>Des outils d'intelligence artificielle pour concevoir plus vite des interfaces modernes.</p>
+                <a href="projets/bande-info/index.html"
+                    target="_blank" rel="noopener">
+                    Voir le site →
+                </a>
             </article>
 
         </div>
     </div>
 </section>
-
-
-<!-- COMPETENCES -->
-<section class="section" id="competences">
-    <div class="container">
-
-        <div class="section-titre">
-            <span>MES OUTILS</span>
-            <h2>Mes compétences <strong>techniques</strong></h2>
-            <p>Les technologies et outils que j'apprends chez DEV IA SCHOOL.</p>
-        </div>
-
-        <div class="grille-competences">
-
-            <article class="competence">
-                <div class="competence-icone">5</div>
-                <h3>HTML5</h3>
-                <p>Structure des pages web</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">3</div>
-                <h3>CSS3</h3>
-                <p>Design et mise en page</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">JS</div>
-                <h3>JavaScript</h3>
-                <p>Interactions et animations</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">GH</div>
-                <h3>GitHub</h3>
-                <p>Hébergement de projets</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">VS</div>
-                <h3>VS Code</h3>
-                <p>Éditeur de code</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">Git</div>
-                <h3>Git</h3>
-                <p>Gestion des versions</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">AG</div>
-                <h3>Google Antigravity</h3>
-                <p>Développement assisté par IA</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">v0</div>
-                <h3>v0.dev</h3>
-                <p>Création d'interfaces avec IA</p>
-                <span>En apprentissage</span>
-            </article>
-
-            <article class="competence">
-                <div class="competence-icone">R</div>
-                <h3>Render</h3>
-                <p>Déploiement de sites web</p>
-                <span>En apprentissage</span>
-            </article>
-
-        </div>
-    </div>
-</section>
-
 
 <!-- PROCESSUS -->
 <section class="section section-fond" id="processus">
     <div class="container">
 
         <div class="section-titre">
-            <span>MON PROCESSUS</span>
-            <h2>Découvrez la méthode <strong>derrière chaque projet</strong></h2>
+            <span>MA MÉTHODE</span>
+            <h2>De votre idée <strong>à votre site en ligne</strong></h2>
         </div>
 
         <div class="grille-processus">
 
             <article class="etape">
                 <span class="etape-numero">01</span>
-                <h3>Écoute & idée</h3>
-                <p>Comprendre votre activité, vos objectifs et ce que vous voulez montrer.</p>
+                <h3>Écoute</h3>
+                <p>
+                    Nous parlons de votre activité, de vos objectifs
+                    et de vos délais.
+                </p>
             </article>
 
             <article class="etape">
                 <span class="etape-numero">02</span>
-                <h3>Structure & design</h3>
-                <p>Choisir l'organisation des pages, les couleurs et le style visuel.</p>
+                <h3>Proposition</h3>
+                <p>
+                    Je vous présente l'organisation des pages,
+                    les couleurs et le style.
+                </p>
             </article>
 
             <article class="etape">
                 <span class="etape-numero">03</span>
-                <h3>Code & IA</h3>
-                <p>Développer en HTML, CSS et JavaScript, avec l'aide d'outils d'IA.</p>
+                <h3>Création</h3>
+                <p>
+                    Je développe votre site en HTML, CSS et JavaScript,
+                    avec l'aide de l'IA.
+                </p>
             </article>
 
             <article class="etape">
                 <span class="etape-numero">04</span>
-                <h3>Test & mise en ligne</h3>
-                <p>Vérifier sur mobile et ordinateur, puis publier le site.</p>
+                <h3>Test et mise en ligne</h3>
+                <p>
+                    Je vérifie le site sur mobile et ordinateur,
+                    puis je le publie.
+                </p>
             </article>
 
         </div>
     </div>
 </section>
 
+<!-- À PROPOS -->
+<section class="section apropos" id="apropos">
+    <div class="container apropos-grille">
 
-<!-- FORMATION -->
-<section class="section" id="formation">
-    <div class="container">
+        <div class="apropos-image">
+            <div class="annick-card">
 
-        <div class="section-titre">
-            <span>MON PARCOURS</span>
-            <h2>Ma <strong>formation</strong></h2>
-            <p>Apprendre aujourd'hui pour construire demain.</p>
-        </div>
+                <div class="annick-photo">
+                    <img src="images/annick.png"
+                         alt="Portrait de KALO Marie Annick">
+                </div>
 
-        <div class="formation-carte">
+                <div class="annick-badge annick-badge-top">
+                    🎓 DEV IA SCHOOL
+                </div>
 
-            <div class="formation-icone">🎓</div>
+                <div class="annick-badge annick-badge-bottom">
+                    🌐 HTML • CSS • JS
+                </div>
 
-            <div>
-                <span class="statut">FORMATION EN COURS</span>
-                <h3>DEV IA SCHOOL</h3>
-                <h4>Formation en développement web et intelligence artificielle</h4>
-                <p>
-                    Apprentissage des fondamentaux du web, découverte des outils
-                    d'intelligence artificielle et réalisation de projets pratiques.
-                </p>
             </div>
+        </div>
+
+        <div class="apropos-texte">
+
+            <span class="petit-titre">MON PARCOURS</span>
+
+            <h3>Je suis KALO Marie Annick</h3>
+
+            <p>
+                Passionnée de technologie et de création numérique,
+                je me forme au développement web et à l'intelligence
+                artificielle chez DEV IA SCHOOL.
+            </p>
+
+            <p>
+                Je travaille avec HTML, CSS, JavaScript, Git, GitHub,
+                VS Code, Google Antigravity, v0.dev et Render,
+                que je continue d'apprendre projet après projet.
+            </p>
+
+            <a href="#contact" class="btn btn-principal">
+                Discutons ensemble ↗
+            </a>
 
         </div>
-    </div>
-</section>
-
-
-<!-- OBJECTIF FREELANCE -->
-<section class="freelance">
-    <div class="container freelance-contenu">
-
-        <span class="petit-titre">MON AMBITION</span>
-
-        <h2>
-            Construire mon avenir dans le
-            <span>développement web avec l'IA.</span>
-        </h2>
-
-        <p>
-            Je souhaite continuer à apprendre, créer des expériences digitales
-            de qualité et développer progressivement mon activité de freelance.
-        </p>
-
-        <a href="#contact" class="btn btn-principal">Parlons de votre projet ↗</a>
 
     </div>
 </section>
-
 
 <!-- CONTACT -->
-<section class="section" id="contact">
+<section class="section section-fond" id="contact">
     <div class="container">
 
         <div class="section-titre">
-            <span>LANCER VOTRE PROJET</span>
-            <h2>Construisons quelque chose de <strong>formidable.</strong></h2>
-            <p>Choisissez la façon la plus simple d'entrer en contact avec moi.</p>
+            <span>VOTRE PROJET</span>
+            <h2>Parlons de <strong>votre site</strong></h2>
+            <p>
+                Décrivez-moi votre besoin par WhatsApp ou par email.
+            </p>
         </div>
 
         <div class="contact-grille">
 
-            <a href="mailto:kalomarieannick427@gmail.com" class="contact-carte">
-                <span>✉</span>
-                <h3>Email</h3>
-                <p>kalomarieannick427@gmail.com</p>
-            </a>
+            <a href="https://wa.me/261328719846"
+                target="_blank" rel="noopener"
+                class="contact-carte">
 
-            <a href="https://wa.me/261328719846" target="_blank" rel="noopener" class="contact-carte">
                 <span>📱</span>
                 <h3>WhatsApp</h3>
                 <p>+261 32 87 19 846</p>
+
             </a>
 
-            <div class="contact-carte">
-                <span>🎓</span>
-                <h3>Formation</h3>
-                <p>DEV IA SCHOOL</p>
-            </div>
+            <a href="mailto:kalomarieannick427@gmail.com"
+                class="contact-carte">
+
+                <span>✉</span>
+                <h3>Email</h3>
+                <p>kalomarieannick427@gmail.com</p>
+
+            </a>
 
         </div>
 
@@ -497,52 +440,71 @@
             <h3>Parlez-moi de votre projet</h3>
 
             <div class="champ-ligne">
+
                 <label>
                     Nom complet
-                    <input type="text" id="nom" placeholder="Ex : Jean Dupont" required>
+                    <input type="text" id="nom" name="nom"
+                        autocomplete="name"
+                        placeholder="Votre nom" required>
                 </label>
 
                 <label>
                     Type de projet
-                    <input type="text" id="typeProjet" placeholder="Site vitrine, boutique, autre..." required>
+                    <input type="text" id="typeProjet" name="typeProjet"
+                        placeholder="Vitrine, boutique, réservation..."
+                        required>
                 </label>
+
             </div>
 
             <label>
                 Message
-                <textarea id="message" rows="5" placeholder="Décrivez brièvement vos objectifs et vos délais..." required></textarea>
+                <textarea id="message" name="message" rows="5"
+                    placeholder="Votre activité, ce que vous souhaitez et pour quand..."
+                    required></textarea>
             </label>
 
-            <button type="submit" class="btn btn-principal">Envoyer sur WhatsApp ↗</button>
+            <button type="submit" class="btn btn-principal">
+                Envoyer sur WhatsApp ↗
+            </button>
 
         </form>
 
     </div>
 </section>
 
-
 <!-- FAQ -->
-<section class="section section-fond" id="faq">
+<section class="section" id="faq">
     <div class="container faq-contenu">
 
         <div class="section-titre">
-            <span>TOUT CE QU'IL FAUT SAVOIR</span>
+            <span>AVANT DE COMMENCER</span>
             <h2>Questions <strong>fréquentes</strong></h2>
         </div>
 
         <details class="faq-item">
-            <summary>Qui est KALO Marie Annick ?</summary>
-            <p>Je suis une développeuse web en formation chez DEV IA SCHOOL, passionnée par la technologie, la création numérique et l'intelligence artificielle.</p>
-        </details>
-
-        <details class="faq-item">
             <summary>Quels types de sites réalisez-vous ?</summary>
-            <p>Des sites vitrines, des boutiques en ligne avec commande par WhatsApp et des pages interactives en HTML, CSS et JavaScript.</p>
+            <p>
+                Des sites vitrines, des landing pages, des boutiques
+                en ligne simples et des sites de demande de réservation,
+                avec contact par WhatsApp.
+            </p>
         </details>
 
         <details class="faq-item">
             <summary>Comment démarrer un projet avec vous ?</summary>
-            <p>Écrivez-moi par WhatsApp, par email ou avec le formulaire ci-dessus. Nous échangeons sur vos besoins, puis je vous propose la suite.</p>
+            <p>
+                Écrivez-moi par WhatsApp, par email ou avec le formulaire.
+                Nous échangeons sur vos besoins, puis je vous propose la suite.
+            </p>
+        </details>
+
+        <details class="faq-item">
+            <summary>Mon site sera-t-il lisible sur téléphone ?</summary>
+            <p>
+                Oui, je vérifie l'affichage sur mobile et sur ordinateur
+                avant la mise en ligne.
+            </p>
         </details>
 
     </div>
@@ -550,16 +512,21 @@
 
 </main>
 
-
 <!-- FOOTER -->
 <footer class="footer">
     <div class="container footer-contenu">
 
-        <img src="images/logo-annick.png" alt="Logo ANNICK" class="logo-img">
+        <img src="images/logo-annick.png"
+            alt="Logo ANNICK"
+            class="logo-img">
 
-        <p>© <span id="annee"></span> ANNICK — Tous droits réservés.</p>
+        <p>
+            © <span id="annee"></span> ANNICK — Tous droits réservés.
+        </p>
 
-        <p class="footer-signature">Apprendre • Créer • Réussir ♥</p>
+        <p class="footer-signature">
+            Apprendre • Créer • Réussir ♥
+        </p>
 
     </div>
 </footer>
